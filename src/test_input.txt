@@ -1,0 +1,9 @@
+The quick brown fox jumps over the lazy dog. This is a simple test sentence for tokenization.
+
+Large language models (LLMs) process text by breaking it into tokens. Each token represents a piece of the input text, which could be a word, a subword, or even a single character. The number of tokens directly affects the cost and speed of processing.
+
+Understanding token counts is important for developers working with AI APIs. Different models use different tokenization schemes. For example, GPT-4 uses the cl100k_base encoding, which has a vocabulary of about 100,000 tokens.
+
+中文测试：这是一段中文文本。大语言模型通过将文本分割成token来处理自然语言。每个token可以是一个汉字、一个词组或者一个子词单元。了解token数量对于估算API调用成本非常重要。
+
+In conclusion, token counting helps us estimate costs and plan our AI applications more effectively. By understanding how text is broken down into tokens, we can write more efficient prompts and reduce unnecessary expenses.
