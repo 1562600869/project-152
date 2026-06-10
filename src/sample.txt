@@ -1,0 +1,12 @@
+Large Language Models (LLMs) have revolutionized the field of artificial intelligence. These models, such as GPT-4 and Claude, are trained on vast amounts of text data and can generate human-like responses to a wide variety of prompts.
+
+大型语言模型（LLM）已经彻底改变了人工智能领域。这些模型通过在大量文本数据上进行训练，能够对各种提示生成类似人类的回答。Tokenization是理解这些模型工作原理的关键步骤。
+
+Token counting is essential for managing API costs and staying within context window limits. The cl100k_base encoding, used by GPT-4 and ChatGPT, typically encodes English text at roughly 4 characters per token, while Chinese characters often map to 1-2 tokens each.
+
+在实际应用中，开发者需要精确计算输入文本的token数量，以便：
+1. 控制API调用成本
+2. 确保不超过模型的上下文窗口限制
+3. 优化提示词的设计
+
+This is a mixed-language test file designed to validate the token counter implementation with both English and Chinese text, numbers like 12345, and special characters: @#$%^&*()!
